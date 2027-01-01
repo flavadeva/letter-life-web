@@ -45,7 +45,7 @@ Letters are colored by the kind of sound they make. White means the letters spel
 | Pinch (phones and tablets) | Zooms out for a bigger play area, and back in |
 | Resize the window (computers) | A bigger window gives a bigger play area |
 
-The numbers on the top bar show the letters in play, the most allowed, and the size of the play area.
+The numbers on the top bar show the number of letters in play, the max, and the play area size.
 
 If it runs slowly, zoom back in, lower the speed or press Reset.
 
