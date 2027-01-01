@@ -6,7 +6,7 @@
 
 [![Letter Life in play: colored letters bonded into chains, hunters with outlines, words in white, and a row of found words along the bottom](screenshot.png)](https://flavadeva.github.io/letter-life-web/)
 
-Letter Life is a restless soup of letters that evolves on its own. Letters drift in, latch together, fold into strange creatures, snap apart and hunt each other, and now and then they spell something. Sit back and watch, or dive in and catch the words before they break up. It runs in a web browser on a computer, tablet or phone.
+Letter Life is a restless soup of letters that evolves on its own. Letters drift in, latch together, fold into strange creatures, snap apart and hunt each other, and now and then they spell something. Sit back and watch, or dive in and match the words before they break up. It runs in a web browser on a computer, tablet or phone.
 
 ## What happens in the soup
 
@@ -16,6 +16,12 @@ Letter Life is a restless soup of letters that evolves on its own. Letters drift
 - Chains of 5 or more letters become hunters, with an outline, and eat shorter ones.
 - A hunter that goes hungry starts shedding letters.
 - Letters that spell a word turn white. Words help hold their chains together.
+
+## Matching words
+
+Words that show up in the soup are listed along the bottom. They stay bright while the soup still spells them and turn gray once they break up or you've matched them. Tap a white word in the soup and the same word in that row, in either order.
+
+A match scores 10 points per letter, multiplied by the speed setting. There is no time limit.
 
 ## Why the colors?
 
@@ -28,12 +34,6 @@ Letters are colored by the kind of sound they make. White means the letters spel
 | ![S F V Z H X](colors/yellow.svg) | Hissers: air hisses or breathes through |
 | ![M N](colors/purple.svg) | Hummers: a hum through the nose |
 | ![L R W Y](colors/blue.svg) | Flowing: smooth, gliding sounds |
-
-## Matching words
-
-Words that show up in the soup are listed along the bottom. They stay bright while the soup still spells them and turn gray once they break up or you've matched them. Tap a white word in the soup and the same word in that row, in either order.
-
-A match scores 10 points per letter, multiplied by the speed setting. There is no time limit.
 
 ## Controls
 
