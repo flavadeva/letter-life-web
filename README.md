@@ -1,0 +1,41 @@
+# Letter Life
+
+**[Play it here](https://flavadeva.github.io/letter-life-web/):** https://flavadeva.github.io/letter-life-web/
+
+**Conway's Game of Life meets the English language, and you can play along.**
+
+Letter Life is a restless soup of letters that evolves on its own. Letters drift in, latch together, fold into strange creatures, snap apart and hunt each other, and now and then they spell something. Sit back and watch, or dive in and catch the words before they break up. It runs in a web browser on a computer, tablet or phone.
+
+## What happens in the soup
+
+- Letters drift in from the edges and join into chains.
+- Chains fold into shapes, and sometimes snap.
+- Chains of 5 or more letters become hunters, with an outline, and eat shorter ones.
+- A hunter that goes hungry starts shedding letters.
+- Letters that spell a word turn white. Words help hold their chains together.
+
+## Matching words
+
+Words that show up in the soup are listed along the bottom. Tap a white word in the soup and the same word in that row, in either order.
+
+A match scores 10 points per letter, multiplied by the speed setting. There is no time limit.
+
+## Controls
+
+| Control | What it does |
+| --- | --- |
+| Speed (top left) | From 0.25x, calm, to 10x, frantic |
+| Reset (top right, or the R key) | Starts over and clears the score |
+| Lock max | Keeps the letter limit the same when the play area changes size |
+| Pinch (phones and tablets) | Zooms out for a bigger play area, and back in |
+| Resize the window (computers) | A bigger window gives a bigger play area |
+
+The numbers on the top bar show the letters in play, the most allowed, and the size of the play area.
+
+If it runs slowly, zoom back in, lower the speed or press Reset.
+
+## Credits
+
+Made by [flavadeva](https://github.com/flavadeva).
+
+The word list comes from SCOWL. See [SCOWL-Copyright.txt](SCOWL-Copyright.txt).
