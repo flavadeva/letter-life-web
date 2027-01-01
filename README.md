@@ -23,7 +23,7 @@ Words that show up in the soup are listed along the bottom. Tap a white word in 
 
 A match scores 10 points per letter, multiplied by the speed setting. There is no time limit.
 
-## Why the colors?
+## Colors
 
 Letters are colored by the kind of sound they make. White means the letters spell a word.
 
