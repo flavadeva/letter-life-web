@@ -4,6 +4,8 @@
 
 **Conway's Game of Life meets the English language, and you can play along.**
 
+[![Letter Life in play: colored letters bonded into chains, hunters with outlines, words in white, and a row of found words along the bottom](screenshot.png)](https://flavadeva.github.io/letter-life-web/)
+
 Letter Life is a restless soup of letters that evolves on its own. Letters drift in, latch together, fold into strange creatures, snap apart and hunt each other, and now and then they spell something. Sit back and watch, or dive in and catch the words before they break up. It runs in a web browser on a computer, tablet or phone.
 
 ## What happens in the soup
