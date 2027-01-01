@@ -11,10 +11,23 @@ Letter Life is a restless soup of letters that evolves on its own. Letters drift
 ## What happens in the soup
 
 - Letters drift in from the edges and join into chains.
+- New letters arrive as often as they are used in English, so you see lots of E and hardly any Z.
 - Chains fold into shapes, and sometimes snap.
 - Chains of 5 or more letters become hunters, with an outline, and eat shorter ones.
 - A hunter that goes hungry starts shedding letters.
 - Letters that spell a word turn white. Words help hold their chains together.
+
+## Why the colors?
+
+Letters are colored by the kind of sound they make. White means the letters spell a word.
+
+| Letters | What they share |
+| --- | --- |
+| ![A E I O U](colors/green.svg) | Vowels: open sounds, with air flowing freely |
+| ![P B T D K G C J Q](colors/red.svg) | Stops: the air is blocked, then released |
+| ![S F V Z H X](colors/yellow.svg) | Hissers: air hisses or breathes through |
+| ![M N](colors/purple.svg) | Hummers: a hum through the nose |
+| ![L R W Y](colors/blue.svg) | Flowing: smooth, gliding sounds |
 
 ## Matching words
 
