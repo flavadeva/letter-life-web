@@ -49,6 +49,8 @@ The numbers on the top bar show the letters in play, the most allowed, and the s
 
 If it runs slowly, zoom back in, lower the speed or press Reset.
 
+For comments or questions, see the [Discussions tab](https://github.com/flavadeva/letter-life-web/discussions).
+
 ## Credits
 
 Made by [flavadeva](https://github.com/flavadeva).
