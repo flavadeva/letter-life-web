@@ -19,7 +19,7 @@ Letter Life is a restless soup of letters that evolves on its own. Letters drift
 
 ## Matching words
 
-Words that show up in the soup are listed along the bottom. They stay bright while the soup still spells them and turn gray once they break up or you've matched them. Tap a white word in the soup and the same word in that row, in either order.
+Words that show up in the soup are listed along the bottom. They stay bright while the soup still spells them and turn gray once they break up or you've matched them. Tap a white word in the soup and the matching word at the bottom, in either order.
 
 A match scores 10 points per letter, multiplied by the speed setting. There is no time limit.
 
