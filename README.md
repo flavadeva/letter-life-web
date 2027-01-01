@@ -31,7 +31,7 @@ Letters are colored by the kind of sound they make. White means the letters spel
 
 ## Matching words
 
-Words that show up in the soup are listed along the bottom. Tap a white word in the soup and the same word in that row, in either order.
+Words that show up in the soup are listed along the bottom. They stay bright while the soup still spells them and turn gray once they break up or you've matched them. Tap a white word in the soup and the same word in that row, in either order.
 
 A match scores 10 points per letter, multiplied by the speed setting. There is no time limit.
 
